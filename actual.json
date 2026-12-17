@@ -1,25 +1,21 @@
 {
-    "updated":  "2026-12-16T14:35:25Z",
+    "updated":  "2026-12-17T01:54:07Z",
     "sites":  {
-                  "lord-filmcsa2.icu":  {
-                                            "moved":  true,
-                                            "url":  "https://lord-filmsis23.icu"
-                                        },
-                  "lord-filmzxx5.icu":  {
-                                            "moved":  true,
-                                            "url":  "https://lord-filmzoz42.icu"
-                                        },
                   "lord-filmsis23.icu":  {
                                              "moved":  true,
                                              "url":  "https://lord-filmgia54.icu"
                                          },
                   "lord-filmzoz42.icu":  {
-                                             "moved":  false,
-                                             "url":  ""
+                                             "moved":  true,
+                                             "url":  "https://lord-filmeew37.icu"
                                          },
                   "lord-filmenima2.icu":  {
                                               "moved":  false,
                                               "url":  ""
-                                          }
+                                          },
+                  "lord-filmgia54.icu":  {
+                                             "moved":  false,
+                                             "url":  ""
+                                         }
               }
 }
