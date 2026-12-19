@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T01:54:07Z",
+    "updated":  "2026-12-19T01:25:30Z",
     "sites":  {
                   "lord-filmsis23.icu":  {
                                              "moved":  true,
@@ -14,8 +14,8 @@
                                               "url":  ""
                                           },
                   "lord-filmgia54.icu":  {
-                                             "moved":  false,
-                                             "url":  ""
+                                             "moved":  true,
+                                             "url":  "https://lord-filmsrs76.icu"
                                          }
               }
 }
